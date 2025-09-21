@@ -1,0 +1,126 @@
+  <!-- SECTION TWO -->
+<section class="max-w-dvw flex justify-center items-center py-20">
+    <div>
+        <h2 class="mx-24 font-bold text-[40px] leading-[100%] pb-14">Business solutions for MSMEs</h2>
+        <div class="mx-24 grid-cols-2 flex gap-8">
+            <div class="border-gray-400 border-2 rounded-lg p-14">
+                <img class="w-[102.30px] h-[100px]" src="images/Operations1.png" alt="">
+                <h3 class="font-bold py-6 text-[20px]">Enable smart operations for your business</h3>
+                <p class=" text-lg">Optimize your business progress, Manage, track and respond <br> to business demands on the go with the Bridge App.</p>
+            </div>
+            <div class="border-gray-400 border-2 rounded-lg p-14">
+                <img class="w-[118.88px] h-[100px]" src="images/Layer2.png" alt="">
+                <h3 class="font-bold py-6 text-[20px]">Manage business finances and metrics in a new way</h3>
+                <p class="text-lg">Track and manage your business finances better, Always stay one stay <br> ahead.</p>
+            </div>
+        </div>
+    </div>
+</section>  
+<!-- SECTION THREE -->
+ <section class="screen max-w-dvw mx-auto py-11 flex justify-center items-center">
+<div class="mx-24 grid-cols-2 flex gap-36">
+    <div> <img class="w-[561.69] h-[700px]" src="images/ProductCarousel.png" alt=""></div>
+    <div  class="pt-96">
+        <h2 class="font-bold text-[40px] leading-[130%]">Manage your business <br> conveniently from anywhere</h2>
+        <p class="mt-10 text-2xl font-normal">We have built smart innovative tools to help <br> African MSMEs run and manage their business <br> operations smoothly.</p>
+        <p class="text-lg font-semibold text-[#2964FC] pt-14 flex">Get Started &nbsp;<img src="images/arrRight.svg" alt=""> </p>
+    </div>
+</div>
+ </section>
+ <!-- SECTION FOUR -->
+   <section class="screen max-w-dvw mx-auto py-11 flex justify-center items-center">
+<div class="mx-24 grid-cols-2 flex gap-36 mt-16">
+    <div  class="pt-96">
+        <h2 class="font-bold text-[40px] leading-[130%]">Easy access to all your <br> financial details</h2>
+        <p class="mt-10 text-2xl font-normal">Gain access to all your financial details and <br> transactions to make more informed business <br> decisions.</p>
+        <p class="text-lg font-semibold text-[#2964FC] pt-14 flex">Get Started &nbsp;<img src="images/arrRight.svg" alt=""> </p>
+    </div>
+    <div> <img class="w-[561.69] h-[700px]" src="images/ProductCarousel2.png" alt=""></div>
+</div>
+ </section>
+ <!-- SECTION FIVE -->
+   <section class="screen max-w-dvw mx-auto border-2 py-11 flex justify-center items-center">
+<div class="mx-24 grid-cols-2 flex gap-36 mt-16">
+    <div> <img class="w-[561.69] h-[700px]" src="images/ProductCarousel3.png" alt=""></div>
+    <div  class="pt-96">
+        <h2 class="font-bold text-[40px] leading-[130%]">Process customer invoices <br> faster</h2>
+        <p class="mt-10 text-2xl font-normal">Generate automated invoices for your customers <br> with your mobile phone.</p>
+        <p class="text-lg pb-34 font-semibold text-[#2964FC] pt-14 flex">Get Started &nbsp;<img src="images/arrRight.svg" alt=""> </p>
+    </div>
+</div>
+ </section>
+ <!-- SECTION SIX -->
+   <section class="bg-[url('./images/Rectangle240.png')] bg-center bg-cover h-[800px] flex justify-center items-center screen max-w-dvw mx-auto pb-60">
+        <div class="">
+        </div>
+        
+        <div class="flex grid-cols-2 gap-[123px] max-w-dvw">
+            <div class="h-[650px] w-[571px] mt-[75px]">
+                <h2 class="text-[40px] font-bold leading-[100%] mb-12">Get started with Bridge in 3 <br> easy steps</h2>
+                <img class="h-[637px] w-[571px]" src="images/Frame34.png" alt="">
+            </div>
+            <div class="mt-[260px]">
+                <p class="font-bold text-2xl text-[#62688F]">01</p>
+                <p class="font-bold text-2xl py-2">Download the Bridge app</p>
+                <p class="font-medium text-[20px] mb-8 text-[#62688F] leading-[100%]">Get our mobile app from either Google playstore or Apple <br> appstore.</p>
+                 
+                 <p class="font-bold text-2xl text-[#62688F]">02</p>
+                <p class="font-bold text-2xl py-2">Set up your business account</p>
+                <p class="font-medium text-[20px] mb-8 text-[#62688F] leading-[100%]">Complete your account verification and provide relevant <br>information on your business.</p>
+               
+               <p class="font-bold text-2xl text-[#62688F]">03</p>
+                <p class="font-bold text-2xl py-2">Grow your business!</p>
+                <p class="font-medium text-[20px] text-[#62688F] leading-[100%]">Take advantage of our smart tools, implements them in your <br>business and watch it thrive.</p>
+                
+                <div class="flex gap-6 ">
+                        <button class="mt-24 border-2 flex items-center justify-center py-4 px-7 bg-blue-700 text-white rounded-lg"> Get Started &nbsp;<img class="text-white" src="images/arrRightWhite.svg" alt=""></button>
+                    </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECTION SEVEN -->
+<!-- SECTION SEVEN -->
+
+<section class="w-screen max-w-dvw flex flex-col justify-center px-6 text-left mx-auto">
+  <div class="w-screen mx-w-dvw flex justify-center">
+    <div class="ml[0px]">
+      <h3 class="text-[40px] font-bold border-2">Educative information for you</h3>
+      <h3 class="text-2xl font-normal pt-8 pb-14 border-2">
+        Top stories and information from our blog curated to help you start, run and grow your business.
+      </h3>
+    </div>
+
+  </div>
+      
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mx-auto">
+      <div class="shadow-2xl rounded-b-xl">
+        <img class="h-[223px] w-[395px] object-cover" src="images/pexelsKindel.png" alt="">
+        <p class="mt-8 text-[20px] ml-7 font-bold leading-[120%]">
+          Bridge Business : Their journey and <br> what they are offering MSMEs is <br> Africa
+        </p>
+        <p class="mt-8 font-medium text-sm ml-7">Tech Cabal</p>
+        <p class="text-sm ml-7 pb-8">January 2023</p>
+      </div>
+  
+      <div class="shadow-2xl rounded-b-xl">
+        <img class="h-[223px] w-[395px] object-cover" src="images/pexelsKindel.png" alt="">
+        <p class="mt-8 text-[20px] ml-7 font-bold leading-[120%]">
+          Bridge Business : Their journey and <br> what they are offering MSMEs is <br> Africa
+        </p>
+        <p class="mt-8 font-medium text-sm ml-7">Techpoint Africa</p>
+        <p class="text-sm ml-7 pb-8">August 2023</p>
+      </div>
+  
+      <div class="shadow-2xl rounded-b-xl">
+        <img class="h-[223px] w-[395px] object-cover" src="images/pexelsKindel.png" alt="">
+        <p class="mt-8 text-[20px] ml-7 font-bold leading-[120%]">
+          Bridge Business : Their journey and <br> what they are offering MSMEs is <br> Africa
+        </p>
+        <p class="mt-8 font-medium text-sm ml-7">Tech Crunch</p>
+        <p class="text-sm ml-7 pb-8">January 2024</p>
+      </div>
+    </div>
+
+  
+</section>

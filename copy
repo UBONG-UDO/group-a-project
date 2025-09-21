@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+    
+</head>
+<body>
+
+
+
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md fixed w-full z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <!-- Logo -->
+        <div class="flex-shrink-0 text-2xl font-bold text-indigo-600">
+          MyLogo
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-6">
+          <a href="home.html" class="text-gray-700 hover:text-indigo-600">Home</a>
+          <a href="#" class="text-gray-700 hover:text-indigo-600">About</a>
+          <a href="#" class="text-gray-700 hover:text-indigo-600">Services</a>
+          <a href="#" class="text-gray-700 hover:text-indigo-600">Contact</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <div class="md:hidden">
+          <button id="hamburger" class="flex flex-col space-y-1.5 focus:outline-none">
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md">
+    <a href="home.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Home</a>
+    <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">About</a>
+    <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Services</a>
+    <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Contact</a>
+  </div>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+
+
+
+
+
+    <section class="pt-10">
+        <h1 class="text-red-800 font-black">
+            This is my home page
+        </h1>
+    </section>
+</body>
+</html>

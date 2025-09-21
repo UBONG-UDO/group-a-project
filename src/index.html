@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tailwind Hamburger Menu</title>
+
+  <!-- Local Tailwind CSS -->
+  <!-- <link href="css/tailwind.css" rel="stylesheet"> -->
+  <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md fixed w-full z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <!-- Logo -->
+        <div class="flex-shrink-0 text-2xl font-bold text-indigo-600">
+          <img src="images/Bridge.png" alt="Logo">
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-6">
+          <a href="home.html" class="text-gray-700 hover:text-indigo-600">Home</a>
+          <a href="#" class="text-gray-700 hover:text-indigo-600">About<img src="images/arr.svg" alt="" /></a>
+          <a href="#" class="text-gray-700 hover:text-indigo-600">Services<img src="images/arr.svg" alt="" /></a>
+          <a href="#" class="text-gray-700 hover:text-indigo-600">Contact<img src="images/arr.svg" alt="" /></a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <div class="md:hidden">
+          <button id="hamburger" class="flex flex-col space-y-1.5 focus:outline-none">
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md">
+    <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Home<img src="images/arr.svg" alt="" /></a>
+    <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">About<img src="images/arr.svg" alt="" /></a>
+    <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Services<img src="images/arr.svg" alt="" /></a>
+    <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Contact<img src="images/arr.svg" alt="" /></a>
+  </div>
+
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
